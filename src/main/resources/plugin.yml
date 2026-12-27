@@ -1,0 +1,12 @@
+name: CustomEnchants
+version: '1.0'
+main: me.customenchants.CustomEnchants
+api-version: '1.21'
+commands:
+  ce:
+    description: Кастомные чары
+    usage: "/ce list | /ce add <чар> [уровень] | /ce book <чар> [уровень] [игрок] | /ce ench <чар> <уровень> | /ce max"
+    permission: customenchants.admin
+permissions:
+  customenchants.admin:
+    default: op

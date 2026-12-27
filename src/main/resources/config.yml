@@ -1,0 +1,19 @@
+# Шанс в процентах получить кастомный чар за зачарование на 30 уровне.
+# На меньших уровнях шанс пропорционально меньше.
+table-chance:
+  drill: 4.0
+  magnet: 6.0
+  vampirism: 4.0
+  poison: 6.0
+  lightning: 3.0
+  experience: 6.0
+  autosmelt: 4.0
+  unbreaking: 4.0
+  protection: 3.0
+
+# Шанс (0-100), что выпавший чар будет II уровня, а не I
+level-two-chance: 20.0
+
+lightning:
+  chance: 15.0
+  extra-damage: 4.0
